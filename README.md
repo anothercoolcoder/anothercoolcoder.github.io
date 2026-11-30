@@ -1,10 +1,14 @@
 # Andres Niño
-## Student of computer science
-### My linkedin -> https://www.linkedin.com/in/anothercoolcoder/
-### My github -> https://github.com/anothercoolcoder
+## About me
+<div align="center">
+  <img src="cuadrado.jpg" alt="Centered Image" width="120">
+</div>
+
+Colombian student of computer science 
+### [linkedin](https://www.linkedin.com/in/anothercoolcoder/)
+### [github](https://github.com/anothercoolcoder)
 I like to read on my kindle about cal newport, it's cool to be nerd.
 My main os is **fedora linux**
 > talk is cheap, show me the code
-contact: anothercoolcoder@gmail.com
-- I'm studying to get aws solutions architect
+contact: <anothercoolcoder@gmail.com>
 - My main field is ground stations
